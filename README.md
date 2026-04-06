@@ -33,5 +33,5 @@ It analyzes user input skills, matches them with a predefined dataset, and provi
 
 ---
 
-## 📂 Project Structure
+
 
