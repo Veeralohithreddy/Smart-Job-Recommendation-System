@@ -1,0 +1,21 @@
+preferred_label,alt_labels,domain,sub_domain,suitable_roles
+python,['py'],Data Science,Programming,Data Scientist
+machine learning,"['ml','ai ml']",Data Science,ML,Data Scientist
+sql,['database'],Data Science,Database,Data Analyst
+pandas,[],Data Science,Data Analysis,Data Analyst
+numpy,[],Data Science,Data Analysis,Data Scientist
+html,['markup'],Web Development,Frontend,Frontend Developer
+css,['styles'],Web Development,Frontend,Frontend Developer
+javascript,['js'],Web Development,Frontend,Frontend Developer
+react,['reactjs'],Web Development,Frontend,Frontend Developer
+node.js,['node'],Web Development,Backend,Backend Developer
+java,[],Mobile Development,Android,Android Developer
+kotlin,[],Mobile Development,Android,Android Developer
+android studio,[],Mobile Development,Tools,Android Developer
+aws,[],Cloud Computing,Cloud,Cloud Engineer
+docker,[],Cloud Computing,DevOps,DevOps Engineer
+kubernetes,['k8s'],Cloud Computing,DevOps,DevOps Engineer
+networking,[],Cyber Security,Network,Security Analyst
+ethical hacking,[],Cyber Security,Security,Ethical Hacker
+git,[],General,Tools,Software Engineer
+linux,[],General,OS,System Engineer
